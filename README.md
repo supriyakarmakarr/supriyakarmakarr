@@ -15,7 +15,7 @@ I'm a first-year B.Tech CSE (AI) student at **UEM Kolkata**. I'm building my bas
 ## 🎨 Skills
 
 <div align="center">
-<img src="./skills.svg" width="90%" alt="C, C++, Python, NumPy, Pandas, PyTorch, OpenCV, MediaPipe, Streamlit, Git, VS Code, Photoshop, Illustrator"/>
+<img src="./skills.svg" width="50%" alt="C, C++, Python, NumPy, Pandas, MediaPipe, Git, VS Code, Photoshop, Illustrator"/>
 </div>
 
 ## 🚀 Projects
@@ -24,8 +24,8 @@ I'm a first-year B.Tech CSE (AI) student at **UEM Kolkata**. I'm building my bas
 <a href="https://github.com/supriyakarmakarr/HandPilot-"><img src="./handpilot.svg" width="49%" alt="HandPilot repository"/></a>
 <a href="https://github.com/supriyakarmakarr/VoiceGuard-AI"><img src="./voiceguard.svg" width="49%" alt="VoiceGuard AI repository"/></a>
 <br/>
-<img src="./pyq.svg" width="49%" alt="PYQ Revision Planner"/>
-<img src="./graphrag.svg" width="49%" alt="Hybrid GraphRAG"/>
+<a href="https://github.com/supriyakarmakarr/PYQ-Revision-Planner"><img src="./pyq.svg" width="49%" alt="PYQ Revision Planner"/></a>
+<a href="https://github.com/supriyakarmakarr/Hybrid-GraphRAG"><img src="./graphrag.svg" width="49%" alt="Hybrid GraphRAG"/></a>
 </div>
 
 ## 🎯 Current Focus
@@ -38,11 +38,12 @@ I'm a first-year B.Tech CSE (AI) student at **UEM Kolkata**. I'm building my bas
 
 <div align="center">
 
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/supriya_7)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/supriya_karmakarr)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2E8B7A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/supriya-karmakar-1142b5411)
-[![X](https://img.shields.io/badge/X-2B2238?style=for-the-badge&logo=x&logoColor=white)](https://x.com/supriya_karmaka)
+<a href="https://discord.gg/supriya_7"><img src="./discord.svg" width="18%" alt="Discord"/></a>
+<a href="https://instagram.com/supriya_karmakarr"><img src="./instagram.svg" width="18%" alt="Instagram"/></a>
+<a href="https://www.linkedin.com/in/supriya-karmakar-1142b5411"><img src="./linkedin.svg" width="18%" alt="LinkedIn"/></a>
+<a href="https://x.com/supriya_karmaka"><img src="./x.svg" width="18%" alt="X"/></a>
 
+<br/>
 <i>"Still early. Building one small project at a time."</i>
 
 </div>
