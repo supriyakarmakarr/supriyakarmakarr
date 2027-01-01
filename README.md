@@ -15,15 +15,17 @@ I'm a first-year B.Tech CSE (AI) student at **UEM Kolkata**. I'm building my bas
 ## 🎨 Skills
 
 <div align="center">
-<img src="./skills.svg" width="100%" alt="C, C++, Python, NumPy, Pandas, PyTorch, OpenCV, MediaPipe, Streamlit, Git, VS Code, Photoshop, Illustrator"/>
+<img src="./skills.svg" width="90%" alt="C, C++, Python, NumPy, Pandas, PyTorch, OpenCV, MediaPipe, Streamlit, Git, VS Code, Photoshop, Illustrator"/>
 </div>
 
 ## 🚀 Projects
 
 <div align="center">
-<img src="./projects.svg" width="100%" alt="Hand Gesture Presentation Controller, VoiceGuard AI, PYQ Revision Planner, Hybrid GraphRAG"/>
-
-[See the VoiceGuard AI code](https://github.com/supriyakarmakarr/VoiceGuard-AI)
+<a href="https://github.com/supriyakarmakarr/HandPilot-"><img src="./handpilot.svg" width="49%" alt="HandPilot repository"/></a>
+<a href="https://github.com/supriyakarmakarr/VoiceGuard-AI"><img src="./voiceguard.svg" width="49%" alt="VoiceGuard AI repository"/></a>
+<br/>
+<img src="./pyq.svg" width="49%" alt="PYQ Revision Planner"/>
+<img src="./graphrag.svg" width="49%" alt="Hybrid GraphRAG"/>
 </div>
 
 ## 🎯 Current Focus
