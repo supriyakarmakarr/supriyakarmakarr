@@ -15,7 +15,7 @@ I'm a first-year B.Tech CSE (AI) student at **UEM Kolkata**. I'm building my bas
 ## 🎨 Skills
 
 <div align="center">
-<img src="./skills.svg" width="83%" alt="C, C++, Python, NumPy, Pandas, MediaPipe, Git, VS Code, Photoshop, Illustrator"/>
+<img src="./skills-row.svg" width="83%" alt="C, C++, Python, NumPy, Pandas, MediaPipe, Git, VS Code, Photoshop, Illustrator"/>
 </div>
 
 ## 🚀 Projects
